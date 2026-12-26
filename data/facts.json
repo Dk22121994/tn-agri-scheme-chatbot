@@ -1,0 +1,747 @@
+[
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Assistance to the farmers for quality seed production",
+    "benefits": [
+      "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed"
+    ],
+    "eligibility": [
+      "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+      "Preference will be given to farm women groups, Farmers Interest Groups."
+    ],
+    "officials": [
+      "Assistant Agricultural Officer",
+      "Assistant Seed Officer",
+      "Deputy Agricultural Officer",
+      "Agricultural Officer",
+      "Assistant Director of Agriculture",
+      "Joint Director of Agriculture"
+    ],
+    "farmer_groups": [
+      "Farm Women Groups",
+      "Farmers Interest Groups",
+      "All Farmers"
+    ],
+    "items": [
+      "Seed Production",
+      "Certified Class Seeds"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes",
+    "benefits": [
+      "Rs.5 per kg of paddy seeds or 50% cost whichever is less",
+      "Rs.3000 per demonstration of 0.4 Ha each",
+      "Rs.17,000 lumpsum provision for training including Honororium, Training material and conduct of field days"
+    ],
+    "eligibility": [
+      "All farmers are eligible to avail the subsidy under this scheme",
+      "Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+      "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai"
+    ],
+    "officials": [
+      "Assistant Agricultural Officer",
+      "Assistant Seed Officer",
+      "Deputy Agricultural Officer",
+      "Agricultural Officer",
+      "Assistant Director of Agriculture",
+      "Joint Director of Agriculture"
+    ],
+    "farmer_groups": [
+      "All Farmers",
+      "Small/Marginal Women Farmers",
+      "SC/ST"
+    ],
+    "items": [
+      "Paddy Seeds",
+      "Conoweeder",
+      "Marker",
+      "Bio Fertilizers",
+      "Micro Nutrient Mixture",
+      "Training"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+    "benefits": [
+      "100% subsidy for Demonstrations Paddy SRI (1 ha) or Rs.6,000/-"
+    ],
+    "eligibility": [
+      "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10)"
+    ],
+    "officials": [
+      "Assistant Agricultural Officer",
+      "Assistant Seed Officer",
+      "Deputy Agricultural Officer",
+      "Agricultural Officer",
+      "Assistant Director of Agriculture",
+      "Joint Director of Agriculture"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Demonstrations Paddy SRI"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Seed Village Scheme",
+    "benefits": [
+      "Distribution of Foundation / Certified seeds of Paddy at 50% cost",
+      "Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year",
+      "Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+      "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin"
+    ],
+    "eligibility": [
+      "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers"
+    ],
+    "officials": [
+      "Assistant Agricultural Officer",
+      "Assistant Seed Officer",
+      "Deputy Agricultural Officer",
+      "Agricultural Officer",
+      "Assistant Director of Agriculture",
+      "Joint Director of Agriculture"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Foundation Seeds",
+      "Certified Seeds",
+      "Storage Bin",
+      "Training on Seed Production Technology"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts",
+    "benefits": [
+      "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+      "Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+      "Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+      "Production incentive Hybrid rice seeds @ Rs.1000/-qtl",
+      "Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less",
+      "Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less",
+      "Incentives for Conoweeder and other Farm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less",
+      "Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less",
+      "Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less"
+    ],
+    "eligibility": [
+      "All farmers in the National Food Security Mission Rice districts",
+      "33% of the allocation to SF / MF / Women farmers",
+      "16% of the total allocation to SC farmers",
+      "8% to ST farmers",
+      "Assistance limited to five hectare per farmer"
+    ],
+    "officials": [
+      "Assistant Agricultural Officer at the Village Level",
+      "Assistant Seed Officer",
+      "Deputy Agricultural Officer",
+      "Agricultural Officer at the Block Level",
+      "The Assistant Director of Agriculture at the Block Level",
+      "The Joint Director of Agriculture at the District Level"
+    ],
+    "farmer_groups": [
+      "SF / MF / Women Farmers",
+      "SC Farmers",
+      "ST Farmers",
+      "All Farmers"
+    ],
+    "items": [
+      "Improved Package of Practice",
+      "SRI",
+      "Hybrid Rice Technology",
+      "Hybrid Rice Seeds",
+      "Micro Nutrients",
+      "Conoweeder",
+      "Farm Implements",
+      "Plant Protection Chemicals",
+      "Bio-Pesticides",
+      "Transplanter"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Agricultural Mechanisation Programme",
+    "benefits": [
+      "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less."
+    ],
+    "eligibility": [
+      "All Districts (Except Chennai)"
+    ],
+    "officials": [
+      "Assistant Executive Engineer",
+      "Executive Engineer",
+      "Superintending Engineer",
+      "Chief Engineer"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Tractor",
+      "Power Tiller",
+      "Self Propelled Paddy Transplanter",
+      "Self Propelled Paddy Reaper",
+      "Rotavator",
+      "Cultivator",
+      "Disc Plough",
+      "Chisel Plough"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Land Development Scheme Area of operation",
+    "benefits": [
+      "Machinery hire at Government approved charges for Land Shaping, Land Levelling, Land Reclamation, Ploughing, Puddling, Paddy Harvesting by Combine Harvester."
+    ],
+    "eligibility": [
+      "Farmers of all categories"
+    ],
+    "officials": [
+      "Assistant Executive Engineer",
+      "Executive Engineer",
+      "Superintending Engineer",
+      "Chief Engineer"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Tractor",
+      "Bulldozer",
+      "Tractor Mounted Combine Harvester",
+      "Class Crop Tiger Combine Harvester Rubber Track Type"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "National Agriculture Development Programme (NADP)",
+    "benefits": [
+      "50% subsidy assistance for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter",
+      "25% subsidy assistance for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough"
+    ],
+    "eligibility": [
+      "All Districts (except Chennai)"
+    ],
+    "officials": [
+      "Assistant Executive Engineer",
+      "[A]",
+      "[B]",
+      "[C]"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Agricultural Machinery",
+      "Conventional Machinery",
+      "Plastic Lined Farm Pond",
+      "Unlined Farm Pond",
+      "Compartmental Bunding",
+      "Digitisation of Cadastral Maps"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Rain Water Harvesting and Runoff Management Programme and NABARD assisted Rain Water Harvesting Programme",
+    "benefits": [
+      "100% grant on cost of works taken up in community lands, beneficiaries contribute 10% of the cost (5% for SC/ST)",
+      "90% subsidy on cost of works in patta lands, remaining 10% collected as beneficiary share"
+    ],
+    "eligibility": [
+      "All Districts (Except Chennai and Nilgiris)",
+      "Kanchipuram",
+      "Thiruvallur",
+      "Villupuram",
+      "Cuddalore",
+      "Vellore",
+      "Salem",
+      "Erode",
+      "Namakkal",
+      "Trichy",
+      "Perambalur",
+      "Karur",
+      "Dindigul",
+      "Theni",
+      "Virudhunagar",
+      "Ramnad",
+      "Sivaganga",
+      "Thoothukudi",
+      "Coimbatore",
+      "Nilgiris"
+    ],
+    "officials": [
+      "Assistant Executive Engineer",
+      "Executive Engineer",
+      "Superintending Engineer",
+      "Chief Engineer"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Percolation Ponds",
+      "Major Check Dams",
+      "Medium Check Dams",
+      "Minor Check Dams",
+      "Farm Ponds",
+      "Rejuvenation of Unused Wells",
+      "Village Tanks",
+      "Ooranies"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Replacement of old Pumpsets with new Pumpsets",
+    "benefits": [
+      "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less for SC/ST Farmers for Pump sets below 5 HP",
+      "Subsidy of Rs.2500 or 25% of the cost of the pump set Whichever is less for Other Farmers for Pump sets below 5 HP",
+      "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less for SC/ST Farmers for Pump sets of 5 HP & above",
+      "Subsidy of Rs.5000 or 25% of the cost of the pump set Whichever is less for Other Farmers for Pump sets of 5 HP & above",
+      "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less for Cost of renewal of panel and other electrical accessories"
+    ],
+    "eligibility": [
+      "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)"
+    ],
+    "officials": [
+      "Assistant Executive Engineer",
+      "Executive Engineer",
+      "Superintending Engineer",
+      "Chief Engineer"
+    ],
+    "farmer_groups": [
+      "SC/ST Farmers",
+      "Other Farmers"
+    ],
+    "items": [
+      "Pumpsets",
+      "Electrical Accessories"
+    ]
+  },
+  {
+    "region": "Tamil Nadu",
+    "scheme": "Promoting SRI in 40000 Ha. through conduct of demonstrations",
+    "benefits": [
+      "Supply of seeds and other key inputs @ Rs.800/- per ha",
+      "Supply of Conoweeder and Marker @ Rs.2200/- per ha",
+      "Supply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost for custom hiring"
+    ],
+    "eligibility": [
+      "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari",
+      "3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris"
+    ],
+    "officials": [
+      "A",
+      "B",
+      "C"
+    ],
+    "farmer_groups": [
+      "Women Self Help Groups",
+      "TANWABE / SHG Women Groups"
+    ],
+    "items": [
+      "Seeds",
+      "Conoweeder",
+      "Marker"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "Crop Insurance Scheme: Kerala",
+    "benefits": [
+      "Rs.100.00 lakhs for crop insurance coverage"
+    ],
+    "eligibility": [
+      "Any farmer."
+    ],
+    "officials": [
+      "Agriculture Department"
+    ],
+    "farmer_groups": [
+      "Farmers enrolled in this insurance scheme"
+    ],
+    "items": [
+      "Crop Insurance"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "National Agricultural Insurance Scheme (NAIS): Kerala",
+    "benefits": [
+      "Rs.1.50 crores allocated for the scheme will be utilised as 50 percent contribution of the State (excluding salary component) towards the NAIS scheme",
+      "Rs. 0.25 crores of the allocation of the scheme towards 25% share of premium for initiating coconut crop insurance scheme",
+      "Total allocation of the NAIS for 2009-10 is Rs. 200 lakhs"
+    ],
+    "eligibility": [
+      "A Farmer dealing with the farming of paddy",
+      "A Farmer dealing with the farming of banana",
+      "A Farmer dealing with the farming of tapioca",
+      "A Farmer dealing with the farming of ginger",
+      "A Farmer dealing with the farming of turmeric",
+      "A Farmer dealing with the farming of pineapple"
+    ],
+    "officials": [
+      "Agriculture Department",
+      "Local Self Government Institutions"
+    ],
+    "farmer_groups": [
+      "Individual",
+      "Community",
+      "Other",
+      "Any farmer covered under this insurance programme"
+    ],
+    "items": [
+      "Paddy",
+      "Banana",
+      "Tapioca",
+      "Ginger",
+      "Turmeric",
+      "Pineapple",
+      "Coconut Crop Insurance"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "Schemes for Integrated Pest Management System: Kerala",
+    "benefits": [
+      "Rs. 50.00 lakh total outlay"
+    ],
+    "eligibility": [
+      "Any farmer."
+    ],
+    "officials": [
+      "Department of Agriculture",
+      "Concerned Panchayat"
+    ],
+    "farmer_groups": [
+      "Farmers"
+    ],
+    "items": [
+      "Integrated Pest Management System"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "Sustainable Development of Rice Based Farming System: Kerala",
+    "benefits": [
+      "Rs.2300.00 lakhs total outlay"
+    ],
+    "eligibility": [
+      "Any farmer engaged in cultivation of rice."
+    ],
+    "officials": [
+      "Agriculture Department",
+      "Kudumbasree",
+      "Local Self Governments",
+      "Research Institutions",
+      "Financial Institutions"
+    ],
+    "farmer_groups": [
+      "Individual",
+      "Family",
+      "Community",
+      "Women",
+      "Children"
+    ],
+    "items": [
+      "Rice Productivity"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+    "benefits": [
+      "Rs.6011.10 lakhs allocation for the scheme"
+    ],
+    "eligibility": [
+      "The Department of Agriculture has to prepare Agriculture plans and State Agriculture plans based on the guidelines of the Planning Commission through the State Planning Board."
+    ],
+    "officials": [
+      "Agriculture Department",
+      "Local Self Governments"
+    ],
+    "farmer_groups": [
+      "Individual",
+      "Family",
+      "Community",
+      "Women"
+    ],
+    "items": [
+      "Agriculture Plans",
+      "State Agriculture Plans"
+    ]
+  },
+  {
+    "region": "Kerala",
+    "scheme": "Schemes under Marco Management Rice development",
+    "benefits": [],
+    "eligibility": [],
+    "officials": [
+      "Assistant Executive Engineer",
+      "Agricultural Officer",
+      "Field Assistant"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Seed Production Programmes",
+      "Land and Other Infrastructure Development",
+      "HYV Seed",
+      "Soil Ameliorants",
+      "Plant Protection in Rice",
+      "INM in Rice",
+      "Seedicides"
+    ]
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "benefits": [],
+    "eligibility": [],
+    "officials": [
+      "Ministry Of Agriculture",
+      "State Agriculture Departments"
+    ],
+    "farmer_groups": [],
+    "items": []
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "National Agricultural Insurance Scheme (NAIS)",
+    "benefits": [
+      "Insurance coverage for notified crops affected by natural calamities, pests, and diseases",
+      "Financial support to stabilize farm incomes in disaster years"
+    ],
+    "eligibility": [
+      "Farmers in Karnataka"
+    ],
+    "officials": [
+      "Department of Agriculture and Cooperation",
+      "Local Self Government Institutions"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Insurance Coverage",
+      "Financial Support"
+    ]
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "Minikit Programme for Rice",
+    "benefits": [
+      "[ ]"
+    ],
+    "eligibility": [
+      "[ ]"
+    ],
+    "officials": [
+      "State Departments of Agriculture"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Hybrid Varieties",
+      "High Yielding Varieties"
+    ]
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "Promotion of Integrated Pest Management",
+    "benefits": [],
+    "eligibility": [],
+    "officials": [
+      "Plant Protection Adviser"
+    ],
+    "farmer_groups": [
+      "Farming Community"
+    ],
+    "items": [
+      "Integrated Pest Management",
+      "Bio Pesticides"
+    ]
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "Gramin Bhandaran Yojna",
+    "benefits": [
+      "Creation of scientific storage capacity with allied facilities in rural areas",
+      "Promotion of grading, standardization and quality control of agricultural produce",
+      "Prevention of distress sale immediately after harvest by providing the facility of pledge financing and marketing credit"
+    ],
+    "eligibility": [
+      "A group of financial institutions/banks listed under the scheme"
+    ],
+    "officials": [
+      "Financial Institutions",
+      "Banks"
+    ],
+    "farmer_groups": [
+      "Farmers"
+    ],
+    "items": [
+      "Storage Capacity",
+      "Pledge Financing",
+      "Marketing Credit"
+    ]
+  },
+  {
+    "region": "Karnataka",
+    "scheme": "Pledge Loan Scheme",
+    "benefits": [
+      "Loans up to Rs. 50,000-00 or 60% of the value of the agricultural produce",
+      "No interest will be charged for the first 30 days",
+      "Interest at the rate of 8% and 12.5% will be charged for the next two successive months"
+    ],
+    "eligibility": [
+      "[All farmers]"
+    ],
+    "officials": [
+      "[A]",
+      "[B]",
+      "[C]"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Pledge Loan"
+    ]
+  },
+  {
+    "region": "Central Schemes",
+    "scheme": "Institutional Credit Facilities",
+    "benefits": [
+      "Minimum credit limit is Rs. 3000/-",
+      "Maximum amount of Rs. 50,000 for personal insurance against death",
+      "Maximum amount of Rs. 25,000 for personal insurance against permanent disability"
+    ],
+    "eligibility": [
+      "All categories of farmers",
+      "All agriculture clients having good track record for the last two years",
+      "All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area"
+    ],
+    "officials": [
+      "Task Force on Agricultural Credit",
+      "Commercial Banks",
+      "Regional Rural Banks",
+      "Co-operatives"
+    ],
+    "farmer_groups": [
+      "Small Farmers",
+      "Marginal Farmers",
+      "All Farmers",
+      "Agricultural Labourers"
+    ],
+    "items": [
+      "Crop Loan",
+      "Produce Marketing Loan",
+      "Kisan Credit Card Scheme (KCCS)",
+      "Agricultural Term Loan"
+    ]
+  },
+  {
+    "region": "Central Schemes",
+    "scheme": "Integrated Cereal Development Programme (ICDP)-Rice",
+    "benefits": [
+      "Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower"
+    ],
+    "eligibility": [
+      "All Categories of Farmers"
+    ],
+    "officials": [
+      "District Agriculture Officer"
+    ],
+    "farmer_groups": [
+      "Individual",
+      "Family",
+      "Community",
+      "Women",
+      "Other"
+    ],
+    "items": [
+      "Field Demonstration",
+      "Farmers Field School",
+      "IPM Demonstration",
+      "Seed Distribution",
+      "Farmers Training",
+      "Sprayer P.P. Equipment",
+      "Hand Tool",
+      "Farm Implements",
+      "Power Tiller"
+    ]
+  },
+  {
+    "region": "Central Schemes",
+    "scheme": "Minikit Programme for Rice: Ministry of Agriculture",
+    "benefits": [
+      "100% funding by the Government of India"
+    ],
+    "eligibility": [
+      "All states are eligible to avail this scheme"
+    ],
+    "officials": [
+      "Department of Agriculture & Cooperation"
+    ],
+    "farmer_groups": [
+      "All Farmers"
+    ],
+    "items": [
+      "Hybrid Varieties",
+      "High Yielding Varieties"
+    ]
+  },
+  {
+    "region": "Central Schemes",
+    "scheme": "Minimum support price scheme",
+    "benefits": [
+      "Minimum support price for Paddy Common: Rs.1000",
+      "Minimum support price for Paddy Grade 'A': Rs.1030"
+    ],
+    "eligibility": [
+      "[Eligibility criteria not specified]"
+    ],
+    "officials": [
+      "Commission for Agricultural Costs and Prices",
+      "National Agricultural Co-operative Marketing Federation",
+      "State Level Agencies",
+      "Co-operative Marketing Societies"
+    ],
+    "farmer_groups": [
+      "Paddy Farmers"
+    ],
+    "items": [
+      "Paddy"
+    ]
+  },
+  {
+    "region": "Central Schemes",
+    "scheme": "National Agricultural Insurance Scheme (NAIS)",
+    "benefits": [
+      "50% subsidy in premium for small and marginal farmers, phased out over a period of 5 years on sunset basis"
+    ],
+    "eligibility": [
+      "All farmers loanee and non-loanee both irrespective of the size of their holding"
+    ],
+    "officials": [
+      "General Insurance Corporation of India"
+    ],
+    "farmer_groups": [
+      "Small Farmers",
+      "Marginal Farmers",
+      "All Farmers"
+    ],
+    "items": [
+      "Insurance Coverage",
+      "Financial Support"
+    ]
+  }
+]

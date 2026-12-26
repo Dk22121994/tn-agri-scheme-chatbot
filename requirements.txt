@@ -1,0 +1,12 @@
+playwright==1.66.1
+beautifulsoup4==4.15.0
+langchain-core==1.9.6
+langchain-openai==1.8.11
+langchain-text-splitters==1.2.0
+langchain-community==0.4.2
+faiss-cpu==1.16.1
+numpy==2.5.5
+neo4j==6.4.1
+certifi
+streamlit==1.69.0
+python-dotenv==1.2.5
