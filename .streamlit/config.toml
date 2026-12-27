@@ -1,0 +1,19 @@
+# Colours and fonts of the whole app. Both fonts also support Tamil.
+[theme]
+base = "light"
+primaryColor = "#2c7a3f"
+backgroundColor = "#fafcf3"
+secondaryBackgroundColor = "#edf4dd"
+textColor = "#1e3324"
+borderColor = "#cfdfb4"
+baseRadius = "0.8rem"
+font = "'Hind Madurai':https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "'Baloo Thambi 2':https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@600;700&display=swap, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#e3eecb"
+secondaryBackgroundColor = "#f4f9e8"
+borderColor = "#bfd49a"
+
+[client]
+toolbarMode = "minimal"

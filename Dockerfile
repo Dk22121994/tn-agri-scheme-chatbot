@@ -11,6 +11,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # 4. Copy the code and the prepared data (schemes.md and faiss_index)
 COPY backend/ backend/
 COPY frontend/ frontend/
+COPY .streamlit/ .streamlit/
 COPY data/ data/
 
 # 5. The port Streamlit uses
