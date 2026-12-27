@@ -46,7 +46,7 @@ def count_regions():
 
 
 def ask_box():
-    return st.chat_input("Ask about a scheme, subsidy or officer", disabled=mode is None)
+    return st.chat_input("Ask about a scheme, subsidy or officer", disabled=not mode)
 
 
 def show_banner(small):
@@ -82,7 +82,7 @@ def show_sources(result):
     if result["chunks"]:
         with st.expander(f"📄 Page text: {len(result['chunks'])} schemes"):
             for chunk in result["chunks"]:
-                st.markdown(f"**{get_id(chunk)}**")
+                st.markdown(f"**{get_id(chunk)}** (found by {', '.join(result['found_by'][get_id(chunk)])})")
                 st.text(chunk.page_content)
 
     if result["cypher"]:
@@ -93,7 +93,7 @@ def show_sources(result):
             if result["table"]:
                 st.table(result["table"])
             for row in result["facts"]:
-                found_by = "matched by the graph" if row["scheme"] in result["matched"] else "added for a scheme FAISS found"
+                found_by = "matched by the graph" if row["scheme"] in result["matched"] else "added for a scheme the text search found"
                 st.markdown(f"**{row['scheme']}** ({found_by})")
                 for field in ("benefits", "eligibility", "officials", "farmer_groups", "items"):
                     if row[field]:
@@ -116,10 +116,12 @@ with st.sidebar:
     st.title("🌾 TN Agri Schemes")
     st.subheader("How to search")
     use_vector = st.toggle("Vector search (FAISS)", value=True, help="Finds page text with a similar meaning")
+    use_bm25 = st.toggle("Keyword search (BM25)", value=True, help="Finds page text with the same words")
     use_graph = st.toggle("Knowledge Graph (Neo4j)", value=True, help="Finds schemes by their connections")
     show = st.toggle("Show sources", value=True, help="Shows what each search found")
 
-    mode = {(True, True): "Hybrid", (True, False): "Vector only", (False, True): "Graph only"}.get((use_vector, use_graph))
+    searches = [name for name, on in [("FAISS", use_vector), ("BM25", use_bm25), ("Neo4j", use_graph)] if on]
+    mode = f"Hybrid ({' + '.join(searches)})" if len(searches) > 1 else "".join(f"{name} only" for name in searches)
     if mode:
         st.success(f"Mode: {mode}")
     else:
@@ -166,7 +168,7 @@ if question and mode:
 
     with st.chat_message("assistant", avatar=AVATARS["assistant"]), st.spinner("Searching the schemes..."):
         try:
-            result = answer_question(question, use_vector, use_graph)
+            result = answer_question(question, use_vector, use_bm25, use_graph)
         except Exception as error:  # e.g. Neo4j Aura is paused
             st.error(f"Something went wrong: {error}")
             st.stop()

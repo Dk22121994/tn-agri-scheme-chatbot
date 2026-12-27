@@ -1,14 +1,16 @@
-"""Step 4: question -> FAISS + Neo4j -> one answer from the LLM
+"""Step 4: question -> FAISS + BM25 + Neo4j -> one answer from the LLM
 
 Try it from the project folder:  python -m backend.hybrid_rag
 """
 import json
 import re
 
+from backend.keyword_search import load_keyword_index, search_keywords
 from backend.knowledge_graph import driver, get_scheme_facts, llm, search_graph
 from backend.vector_store import load_chunks, load_vector_store, search_vectors
 
 store = load_vector_store()
+keyword_index = load_keyword_index()
 
 
 def get_id(chunk):
@@ -17,27 +19,55 @@ def get_id(chunk):
 
 
 # --------------------------------------------------
-# 4a. RETRIEVE: collect information from FAISS, the graph, or both
+# 4a. RETRIEVE: collect information from FAISS, BM25 and the graph
 # --------------------------------------------------
-def retrieve(question, use_vector=True, use_graph=True):
-    chunks, cypher, matched, facts, table = [], "", [], [], []
+def merge_rankings(rankings):
+    """Join the FAISS and BM25 results with Reciprocal Rank Fusion (RRF).
 
+    A distance and a BM25 score can't be compared, but positions can. Each search gives
+    a scheme 1 / (60 + position) points, so a scheme that both searches found goes to the top.
+    Returns the chunks, best first, and who found each one: {id: ["FAISS #1", "BM25 #2"]}.
+    """
+    points, chunks, found_by = {}, {}, {}
+    for name, ranking in rankings.items():
+        for position, chunk in enumerate(ranking, 1):
+            scheme = get_id(chunk)
+            chunks[scheme] = chunk
+            points[scheme] = points.get(scheme, 0) + 1 / (60 + position)
+            found_by.setdefault(scheme, []).append(f"{name} #{position}")
+    best_first = sorted(points, key=points.get, reverse=True)
+    return [chunks[scheme] for scheme in best_first], found_by
+
+
+def retrieve(question, use_vector=True, use_bm25=True, use_graph=True):
+    cypher, matched, facts, table = "", [], [], []
+
+    # Text search: by meaning (FAISS), by words (BM25), or both
+    rankings = {}
     if use_vector:
-        chunks = [chunk for chunk, _ in search_vectors(store, question)]
+        rankings["FAISS"] = [chunk for chunk, _ in search_vectors(store, question)]
+    if use_bm25:
+        rankings["BM25"] = [chunk for chunk, _ in search_keywords(keyword_index, question)]
+    chunks, found_by = merge_rankings(rankings)
 
     if use_graph:
         cypher, facts, table = search_graph(question)
         matched = [row["scheme"] for row in facts]
 
-    # Hybrid: each side fills in what the other side found
-    if use_vector and use_graph:
+    # Text and graph: each side fills in what the other side found
+    if rankings and use_graph:
         found = [get_id(chunk) for chunk in chunks]
-        # graph found the scheme, FAISS did not -> add its page text
+        # graph found the scheme, text search did not -> add its page text
         chunks += [c for c in load_chunks() if get_id(c) in matched and get_id(c) not in found]
-        # FAISS found the scheme, graph did not -> add its graph facts
+        for scheme in matched:
+            found_by.setdefault(scheme, []).append("Neo4j")
+        # text search found the scheme, graph did not -> add its graph facts
         facts += get_scheme_facts([scheme for scheme in found if scheme not in matched])
 
-    return {"chunks": chunks, "cypher": cypher, "matched": matched, "facts": facts, "table": table}
+    return {
+        "chunks": chunks, "found_by": found_by,
+        "cypher": cypher, "matched": matched, "facts": facts, "table": table,
+    }
 
 
 # --------------------------------------------------
@@ -115,9 +145,9 @@ def find_missing(answer, matched):
     return [scheme for scheme in matched if simplify(scheme.rsplit(" (", 1)[0]) not in simplify(answer)]
 
 
-def answer_question(question, use_vector=True, use_graph=True):
+def answer_question(question, use_vector=True, use_bm25=True, use_graph=True):
     """Return the answer, and what was retrieved, so the UI can show it."""
-    found = retrieve(question, use_vector, use_graph)
+    found = retrieve(question, use_vector, use_bm25, use_graph)
     if not found["chunks"] and not found["facts"] and not found["table"]:
         return {"answer": "I could not find any matching scheme.", "missing": [], **found}
 
@@ -141,16 +171,19 @@ def answer_question(question, use_vector=True, use_graph=True):
 
 if __name__ == "__main__":
     question = input("Question: ")
-    # Ask the same question in three ways, to compare them
-    for name, use_vector, use_graph in [
-        ("VECTOR ONLY", True, False),
-        ("GRAPH ONLY", False, True),
-        ("HYBRID", True, True),
+    # Ask the same question in four ways, to compare them
+    for name, use_vector, use_bm25, use_graph in [
+        ("FAISS ONLY", True, False, False),
+        ("BM25 ONLY", False, True, False),
+        ("GRAPH ONLY", False, False, True),
+        ("HYBRID", True, True, True),
     ]:
-        result = answer_question(question, use_vector, use_graph)
+        result = answer_question(question, use_vector, use_bm25, use_graph)
         print(f"\n{'=' * 20} {name} {'=' * 20}")
         print(f"[{len(result['chunks'])} text chunks, {len(result['facts'])} schemes with graph facts, "
               f"{len(result['matched'])} matched by the graph search]\n")
+        for chunk in result["chunks"]:
+            print(f"  {get_id(chunk)}: {', '.join(result['found_by'][get_id(chunk)])}")
         if result["missing"]:
             print(f"[left out at first, so the LLM was asked again: {'; '.join(result['missing'])}]\n")
         print(result["answer"])
