@@ -171,6 +171,7 @@ if question and mode:
             result = answer_question(question, use_vector, use_bm25, use_graph)
         except Exception as error:  # e.g. Neo4j Aura is paused
             st.error(f"Something went wrong: {error}")
+            st.session_state.messages.pop()  # forget the failed question, so it is not shown twice
             st.stop()
 
     st.session_state.messages.append(
